@@ -1,0 +1,24 @@
+Python 3.12.16
+ledger trace: [(16, 0, 0, 0), (12, 3, 1, 0), (7, 7, 2, 0), (0, 12, 4, 0), (0, 4, 4, 8), (4, 0, 4, 8)]
+score at -0.9 = 4.01600058e-11, interval maximum = 9.86587645e-10
+nominal buffer = 3.07017428, actual loss = 10
+shipment worst tails: 1/5 1/10 1/10 0
+independent / robust / strict: (9, 12, 12) (28, 32, 32)
+fractional-cover tail comparisons: 1725
+scan exact, best root set exact, improvement over scan: 2207 3767 1560
+packing comparisons, tight single-support bounds: 381 377
+threshold and reserve probes, certified reductions: 3799 2583
+families with empty scenario: exact tails, strict improvements over full family, binary tests: 1024 552 8192
+without empty scenario: feasible tails, strict cover gaps, infeasible programs: 352 68 166
+without empty scenario: exact 1/5, cover 3/5; knapsack: largest cap first 6, best set 5
+repeated support: strict 9, scan 6, grouped 4, root set 4, robust 4
+two batches: individual VaR 0, pooled VaR 10, joint positive-loss probability 1191/40000
+shipment VaR 9, expected shortfall 21/2; three pairs: 8 minimal sets, packing 1/5
+DAGs, failure queries, ordered traces, DAGs with overlap: (4096, 32768, 196608, 3818)
+feasible one-root transitions in restricted families: 9120
+exact mixed schedule traces, admissions, rejections, resolutions, admissions after evidence: 3960 7414 4466 11880 1738
+conservative mixed schedule traces, admissions, rejections, resolutions, admissions after evidence: 3960 7414 4466 11880 1738
+budget transitions, strict upper gaps: 45927 628
+admission extensions preserving every old outcome: 1785
+two-account comparisons, strict savings: 2187 216
+PASS
