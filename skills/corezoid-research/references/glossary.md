@@ -20,6 +20,13 @@ formal detail. Maintained by hand — add a term when a new work introduces one.
   model in Corezoid. — `patents/US11237835-api-controlled-universal-computing-elements`
 - **Actor graph engine** — patented engine that converts data about an object into an actor-graph
   model and answers simulation requests against it. — `patents/US20240378338-actor-graph-engine`
+- **Commit Hold** — the state between permission to prepare and permission to release: the mediator
+  admits provisional work and keeps a protected reserve that covers its compensation. The least
+  reserve is the largest capped loss over feasible failure sets, counting each canceled operation
+  once (Theorem 1). — `papers/2026-from-prediction-to-commitment`
+- **Sub-Cone Pruning** — on failure of a root assumption, the mediator visits only the failed roots
+  and their active descendants in the causal DAG and compensates each operation once
+  (Proposition 6). — `papers/2026-from-prediction-to-commitment`
 
 ## Regulation and cybernetics
 
