@@ -396,7 +396,7 @@ d(b) = \min_{y \ge 0} \left\{ \sum_{i \in R} p_i y_i : \sum_{i \in F} y_i \ge 1 
 
 Then $\tau(b) = \min\lbrace 1, d(b) \rbrace$; hence $b \ge b_{\mathrm{rob}}$ if and only if $d(b) \le \beta$. Restricting each weight to zero or one gives the root-set test.
 
-*Proof.* For feasible $y$, $\mathbf{1}\lbrace C(F) > b \rbrace \le \sum_{i \in F} y_i$. Taking conditional expectations gives $\tau(b) \le d(b)$. The dual of (9) maximizes $\sum_{F \in \mathcal{A}_b} x_F$ over $x_F \ge 0$ with $\sum_{F \ni i} x_F \le p_i$ for each $i$. Every violating set is nonempty, so the cover is feasible and the packing is bounded. By strong duality the optimal packing has mass $d(b)$. Scale it down to one if necessary. Otherwise put unused mass on $\varnothing$. The resulting law attains $\min\lbrace 1, d(b) \rbrace$, even if $\mathcal{A}_b$ is empty. □
+*Proof.* For feasible $y$, $\mathbf{1}\lbrace C(F) > b \rbrace \le \sum_{i \in F} y_i$. Taking conditional expectations gives $\tau(b) \le d(b)$. The dual of (9) maximizes $`\sum_{F \in \mathcal{A}_b} x_F`$ over $x_F \ge 0$ with $`\sum_{F \ni i} x_F \le p_i`$ for each $i$. Every violating set is nonempty, so the cover is feasible and the packing is bounded. By strong duality the optimal packing has mass $d(b)$. Scale it down to one if necessary. Otherwise put unused mass on $\varnothing$. The resulting law attains $\min\lbrace 1, d(b) \rbrace$, even if $\mathcal{A}_b$ is empty. □
 
 **Connection to Theorem 5.** In the full family with $B > 0$, let $b_-$ be the largest loss below $B$. Only full losses exceed $b_-$. Moving each packing mass to a minimal full-loss subset cannot increase any root load, so $d(b_-) = \lambda^{\ast}$.
 
