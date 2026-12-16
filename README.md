@@ -33,6 +33,7 @@ Every paper is published as an immutable, citable record on [Zenodo](https://zen
 | 17 | [An Exercise in Futility: Work without a Control Loop and a State Structure Isn't Worth Doing](papers/2026-an-exercise-in-futility/) *(essay; first published as BAD WORK)* | Sep 2026 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23015137-blue.svg)](https://doi.org/10.5281/zenodo.23015137) | [PDF](papers/2026-an-exercise-in-futility/paper.pdf) · [MD](papers/2026-an-exercise-in-futility/paper.md) |
 | 18 | [The Company as a Typewriter](papers/2026-company-as-a-typewriter/) *(Codex of Actors, Chapter 2.7)* | Sep 2026 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23190062-blue.svg)](https://doi.org/10.5281/zenodo.23190062) | [PDF](papers/2026-company-as-a-typewriter/paper.pdf) · [MD](papers/2026-company-as-a-typewriter/paper.md) |
 | 19 | [No Program](papers/2026-no-program/) *(essay)* | Oct 2026 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23598371-blue.svg)](https://doi.org/10.5281/zenodo.23598371) | [PDF](papers/2026-no-program/paper.pdf) · [MD](papers/2026-no-program/paper.md) |
+| 20 | [From Prediction to Commitment: Accountable Execution in Actor Graphs under Uncertainty](papers/2026-from-prediction-to-commitment/) | Dec 2026 | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25248315-blue.svg)](https://doi.org/10.5281/zenodo.25248315) | [PDF](papers/2026-from-prediction-to-commitment/paper.pdf) · [MD](papers/2026-from-prediction-to-commitment/paper.md) · [Code](papers/2026-from-prediction-to-commitment/verification/) |
 
 ### Ontology of Transition — parts
 
@@ -107,6 +108,7 @@ graph BT
     EF["An Exercise in Futility<br/>(Sep 2026)"]
     CT["The Company as a<br/>Typewriter (Sep 2026)"]
     NP["No Program<br/>(Oct 2026)"]
+    PC["From Prediction to<br/>Commitment (Dec 2026)"]
 
     RQ -->|cites| NS
     RQ -->|cites| ATG
@@ -166,6 +168,8 @@ graph BT
     CT -->|cites| SC
     NP -->|cites| BPL
     NP -->|cites| NS
+    PC -->|cites| AG
+    PC -->|cites| NS
 ```
 
 Two papers anchor the corpus: *On the Necessity of Noise Suppression* (the cybernetic necessity result) and *Active Transaction Graphs* (the formal actor/graph/ledger framework); the other papers build on one or both.
@@ -205,8 +209,8 @@ The full lifecycle — drafting, review, Zenodo DOI deposit, publication, versio
 
 ## License
 
-- **Text, figures, and papers** (everything under `papers/`, all prose): [CC BY 4.0](LICENSE-CC-BY-4.0)
-- **Code and scripts** (build tooling, CI): [Apache 2.0](LICENSE)
+- **Text, figures, and papers** (everything under `papers/` except code, all prose): [CC BY 4.0](LICENSE-CC-BY-4.0)
+- **Code and scripts** (build tooling, CI, verification code such as [`papers/2026-from-prediction-to-commitment/verification/`](papers/2026-from-prediction-to-commitment/verification/)): [Apache 2.0](LICENSE)
 - **Bibliographic metadata** (`bibliography.bib`, `CITATION.cff`): public domain (CC0)
 - **Third-party material**: US patent texts under `patents/` are public records of the USPTO. Interview originals linked from [`interviews/`](interviews/) remain © their publishing outlets; only the translations and editorial notes in that folder are covered by CC BY 4.0.
 

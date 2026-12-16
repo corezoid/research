@@ -217,6 +217,15 @@
       "doi": "10.5281/zenodo.23598371",
       "zenodo_id": 23598371,
       "has_md": true
+    },
+    {
+      "path": "papers/2026-from-prediction-to-commitment",
+      "pdf": "paper.pdf",
+      "citekey": "vityaz2026commitment",
+      "node": "PC",
+      "doi": "10.5281/zenodo.25248315",
+      "zenodo_id": 25248315,
+      "has_md": true
     }
   ],
   "patents": [
